@@ -1,0 +1,19 @@
+# Generated data and secrets
+*.osm
+*.osm.pbf
+*.net.xml
+*.rou.xml
+*.trips.xml
+*.sumocfg
+*.log
+baseline.xml
+traffico.xml
+intelligente.xml
+.env
+.env.*
+!.env.example
+__pycache__/
+.venv/
+.lake/
+target/
+results/
