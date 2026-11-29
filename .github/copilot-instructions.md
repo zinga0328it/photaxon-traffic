@@ -7,3 +7,5 @@ Read [emergency and alert requirements](../docs/EMERGENCY_ALERTS.md). Keep emerg
 Consult [city infrastructure inventory](../docs/CITY_INFRASTRUCTURE.md) for resource planning and module boundaries. No procurement or physical deployment; the current deliverables remain simulation-only.
 
 Read [network isolation requirements](../docs/NETWORK_ISOLATION.md) before designing any module interface. Deny direct public access and LLM Internet access; segregate external ingestion and updates. No external news or message may authorize a simulated traffic action. Add defensive isolation tests to each relevant milestone.
+
+Read [private identity broker requirements](../docs/KEY_BROKER.md). Design peer identity and key lifecycle separately from decision authority. Keep endpoint private keys local, no public broker endpoint, and no new mandatory online dependency for Lean. Test local fault containment in SUMO only.

@@ -31,3 +31,7 @@ Reject unauthorized, malformed, stale or replayed messages. Isolate suspected co
 - Test update integrity, rollback and credential revocation. Document actual measurements and limitations. No live traffic systems, real police contact or physical deployment.
 
 This document specifies a defensive trust model, not a deployed configuration. All operational changes require maintainer approval and reproducible validation.
+
+## Private broker and availability
+
+The private identity broker coordinates authorized peer enrollment, public identity information, credential rotation and revocation; see KEY_BROKER.md. It is neither a traffic decision authority nor a required relay for every control message. Keep it outside public ingress and separate from Internet collectors and advisory inference. DDoS can still saturate underlying links or exhaust internal resources; evaluate isolation, bounded queues and local continuity rather than claiming immunity. On a network or node fault, restrict the affected control domain while other validated local controllers continue independently.

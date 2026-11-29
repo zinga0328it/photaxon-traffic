@@ -15,3 +15,7 @@ Each milestone requires reproducible evidence and human review before progressio
 ## Cross-cutting cyber-resilience gate
 
 Apply NETWORK_ISOLATION.md from milestone 1 onward. Before enabling distributed or advisory interfaces, verify default-deny ingress/egress, IPv4/IPv6 and overlay authorization, local-only inference, separation of external data and updates, message validation, and recovery from compromised or unavailable modules. Record reproducible defensive tests; do not enable live infrastructure connectivity.
+
+## Identity broker gate
+
+Before distributed experiments, implement and test the private broker contract in KEY_BROKER.md: authenticated enrollment, rotation, revocation, expiry, broker unavailability, internal overload and isolation of an affected simulated controller. Prove and test that broker loss cannot bypass safety gates or interrupt validated local control. No real-road integration.

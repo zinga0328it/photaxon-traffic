@@ -24,3 +24,7 @@ Use mock transport and local audit records by default. Telegram adapter is optio
 - Validate notification labels, schema, deduplication, false positives and absence of personal data with mock delivery. Human review before any Telegram test-channel activation.
 
 No real-world deployment or claim of physical safety. Any future public-road project would require a separate professional safety, legal and authorization process.
+
+## Local fault containment
+
+For simulated controller or communication faults, limit isolation to the smallest independently safe controller domain, preferably one intersection if modeled conditions permit. Keep neighboring intersections operating under validated local policies; assess pedestrian safety, clearance and downstream effects. A single signal is not a guaranteed means of isolating a street. This is fault containment, not deliberate street closure, pursuit interception or vehicle trapping. Escalate to simulated human review if safe local operation cannot be established.

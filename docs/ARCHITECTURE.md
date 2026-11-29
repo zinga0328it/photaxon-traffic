@@ -31,3 +31,7 @@ See [CITY_INFRASTRUCTURE.md](CITY_INFRASTRUCTURE.md) for the preliminary hardwar
 ## Mandatory network trust boundaries
 
 See [NETWORK_ISOLATION.md](NETWORK_ISOLATION.md). Separate the deterministic control zone, private advisory zone, and external-data/update zone. No public application endpoints; no direct LLM Internet access. Authenticated application communication over Yggdrasil, explicit IPv4/IPv6 filtering, least privilege and local fallback remain mandatory. Treat external news and notifications as untrusted, never as authorization for traffic intervention. The lab does not implement intentional congestion or physical enforcement.
+
+## Identity broker and smallest safe fault domain
+
+A separate private broker manages node identity and authorization lifecycle over the private network. Endpoint private keys stay local; authenticated peers establish protected sessions using reviewed standard protocols. Lean and Go remain independent of broker availability during local operation. Prefer one simulated intersection as the fault-containment domain where its safety assumptions hold; do not assume that one signal can close a street. See KEY_BROKER.md.
