@@ -11,3 +11,5 @@ Read [network isolation requirements](../docs/NETWORK_ISOLATION.md) before desig
 Read [private identity broker requirements](../docs/KEY_BROKER.md). Design peer identity and key lifecycle separately from decision authority. Keep endpoint private keys local, no public broker endpoint, and no new mandatory online dependency for Lean. Test local fault containment in SUMO only.
 
 Follow [emergency communications](../docs/EMERGENCY_COMMS.md): Telegram-first, mock-first, synthetic GPS, test-only OTP and authorization, interchangeable transport. Do not enable real recipients or live location collection. No transport may command signal phases or block local control.
+
+MANDATORY: read [finite action space](../docs/FINITE_ACTION_SPACE.md). Implement a closed, versioned advisory enum, strict validation and explicit dispatch; never dynamic execution or a general-purpose agent tool interface. No new action types or privilege escalation without maintainer approval. Build Lean and its safety proofs first; use deterministic mocks before connecting Qwen.

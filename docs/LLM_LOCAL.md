@@ -40,3 +40,7 @@ Qwen may draft clearly labeled synthetic incident reports and propose aggregate 
 ## Isolation requirement
 
 The inference process has no direct Internet egress, public listener, tool access, or control credentials. Only a constrained authenticated internal advisory interface is allowed. A separate restricted external-data collector may fetch permitted public sources; only validated, minimized data crosses the trust boundary. External text may contain prompt injection and cannot authorize control actions. Software and model updates are a separate reviewed maintenance process. See NETWORK_ISOLATION.md. No cloud fallback.
+
+## Closed advisory action catalog
+
+The model returns a selection from a finite, maintainer-approved advisory action catalog, not arbitrary executable instructions. Implement the contract in FINITE_ACTION_SPACE.md. Strictly validate the output independently of model-side formatting constraints. No shell, tools, signal settings, credentials, external destinations or privilege changes. Discard any invalid or stale output without blocking local control. Use deterministic mocks first.

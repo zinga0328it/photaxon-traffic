@@ -39,3 +39,7 @@ A separate private broker manages node identity and authorization lifecycle over
 ## Interchangeable emergency communication gateway
 
 Telegram is the selected first test transport for synthetic emergency-vehicle requests and notifications. The isolated gateway authenticates enrolled test operators, validates OTP and synthetic position data, and forwards only narrowly scoped simulation events through an authorized interface. Qwen may suggest travel objectives; Lean decides admissibility and Go may veto. No public access to either model or control service. SMS/GSM, radio and other transports are future candidates under the same contract. See EMERGENCY_COMMS.md.
+
+## Finite action space — approved design
+
+Qwen can select only a maintainer-approved advisory action from a closed, versioned catalog; deterministic validation and authorization precede dispatch. Lean remains the continuous authority over simulated transitions, independently checked by Go. An advisory action is never a signal command. No generated code, dynamic tools, arbitrary destinations or runtime modification of the catalog. See FINITE_ACTION_SPACE.md.

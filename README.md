@@ -28,6 +28,7 @@ Simulation only, using Eclipse SUMO and TraCI. First scenario: central Rome, Ita
 - [Network isolation and cyber resilience](docs/NETWORK_ISOLATION.md): mandatory trust boundaries and defensive tests.
 - [Private identity broker](docs/KEY_BROKER.md): peer enrollment, key lifecycle and availability requirements.
 - [Emergency communications](docs/EMERGENCY_COMMS.md): Telegram-first test transport, operator authentication and synthetic GPS.
+- [Finite action space](docs/FINITE_ACTION_SPACE.md): mandatory closed advisory action catalog and validation contract.
 - [Rome experiment](docs/ROME_BASELINE.md): reported reference run and known limitations.
 
 ## Status

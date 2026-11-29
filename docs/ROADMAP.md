@@ -19,3 +19,7 @@ Apply NETWORK_ISOLATION.md from milestone 1 onward. Before enabling distributed 
 ## Identity broker gate
 
 Before distributed experiments, implement and test the private broker contract in KEY_BROKER.md: authenticated enrollment, rotation, revocation, expiry, broker unavailability, internal overload and isolation of an affected simulated controller. Prove and test that broker loss cannot bypass safety gates or interrupt validated local control. No real-road integration.
+
+## Finite action space gate
+
+At milestone 1, specify and review the model-side admissibility boundary and proofs for allowed simulated transitions; at milestone 6, implement the closed advisory catalog in FINITE_ACTION_SPACE.md with deterministic mocks first. Validate every catalog entry, invalid selections, unauthorized context, concurrent proposals, stale responses and outage behavior before connecting Qwen. No catalog expansion without maintainer approval. Keep milestones small; no unrelated features or services.
