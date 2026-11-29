@@ -11,3 +11,7 @@
 Each milestone requires reproducible evidence and human review before progression. First Copilot task: milestone 1 on a minimal synthetic model, not citywide control. No automatic deployment.
 
 7. Emergency coordination and notifications: following review of the core safety milestones, implement simulated emergency-vehicle priority and mock alert delivery, then evaluate optional Telegram test-channel integration with maintainer approval. See [EMERGENCY_ALERTS.md](EMERGENCY_ALERTS.md). Test simultaneous conflicting requests, loss of communication, false positives, clearance, downstream congestion, expiry, recovery and notification failures. No real-world police messaging or infrastructure integration.
+
+## Cross-cutting cyber-resilience gate
+
+Apply NETWORK_ISOLATION.md from milestone 1 onward. Before enabling distributed or advisory interfaces, verify default-deny ingress/egress, IPv4/IPv6 and overlay authorization, local-only inference, separation of external data and updates, message validation, and recovery from compromised or unavailable modules. Record reproducible defensive tests; do not enable live infrastructure connectivity.

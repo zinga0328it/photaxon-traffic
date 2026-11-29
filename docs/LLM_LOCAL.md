@@ -36,3 +36,7 @@ Implementation choices (initial concurrency one, bounded queue, exact timeout an
 ## Emergency advisory and notification extension
 
 Qwen may draft clearly labeled synthetic incident reports and propose aggregate emergency priority objectives. No authority to alter phases, approve accusations or select real recipients. The independent notification adapter validates and deduplicates events and uses a mock transport by default. Telegram delivery to an approved test channel is a separate optional step. See [EMERGENCY_ALERTS.md](EMERGENCY_ALERTS.md). Inference and notification failures must never delay the Lean control loop.
+
+## Isolation requirement
+
+The inference process has no direct Internet egress, public listener, tool access, or control credentials. Only a constrained authenticated internal advisory interface is allowed. A separate restricted external-data collector may fetch permitted public sources; only validated, minimized data crosses the trust boundary. External text may contain prompt injection and cannot authorize control actions. Software and model updates are a separate reviewed maintenance process. See NETWORK_ISOLATION.md. No cloud fallback.

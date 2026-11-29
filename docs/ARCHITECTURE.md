@@ -27,3 +27,7 @@ Lean's deterministic executable control loop remains active during normal traffi
 ## Infrastructure planning
 
 See [CITY_INFRASTRUCTURE.md](CITY_INFRASTRUCTURE.md) for the preliminary hardware, software, mathematical-model and operational inventory. The laboratory uses existing resources first; any city-scale physical infrastructure is a separate feasibility assessment, not a deployment plan or authorization.
+
+## Mandatory network trust boundaries
+
+See [NETWORK_ISOLATION.md](NETWORK_ISOLATION.md). Separate the deterministic control zone, private advisory zone, and external-data/update zone. No public application endpoints; no direct LLM Internet access. Authenticated application communication over Yggdrasil, explicit IPv4/IPv6 filtering, least privilege and local fallback remain mandatory. Treat external news and notifications as untrusted, never as authorization for traffic intervention. The lab does not implement intentional congestion or physical enforcement.

@@ -25,6 +25,7 @@ Simulation only, using Eclipse SUMO and TraCI. First scenario: central Rome, Ita
 - [Local LLM decision and benchmark](docs/LLM_LOCAL.md): provider contract and measured performance.
 - [Emergency coordination and alerts](docs/EMERGENCY_ALERTS.md): simulated priority and Telegram test-notification contract.
 - [City infrastructure inventory](docs/CITY_INFRASTRUCTURE.md): laboratory resources, software modules and preliminary city-scale requirements.
+- [Network isolation and cyber resilience](docs/NETWORK_ISOLATION.md): mandatory trust boundaries and defensive tests.
 - [Rome experiment](docs/ROME_BASELINE.md): reported reference run and known limitations.
 
 ## Status

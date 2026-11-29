@@ -5,3 +5,5 @@ Follow [AGENTS.md](../AGENTS.md), [architecture](../docs/ARCHITECTURE.md) and [r
 Read [emergency and alert requirements](../docs/EMERGENCY_ALERTS.md). Keep emergency priority under Lean at every control step. Implement only in the simulator, after core safety milestones; Telegram mock first, no live police integration or intentional obstruction.
 
 Consult [city infrastructure inventory](../docs/CITY_INFRASTRUCTURE.md) for resource planning and module boundaries. No procurement or physical deployment; the current deliverables remain simulation-only.
+
+Read [network isolation requirements](../docs/NETWORK_ISOLATION.md) before designing any module interface. Deny direct public access and LLM Internet access; segregate external ingestion and updates. No external news or message may authorize a simulated traffic action. Add defensive isolation tests to each relevant milestone.
