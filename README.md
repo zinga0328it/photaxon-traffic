@@ -15,13 +15,14 @@ Simulation only, using Eclipse SUMO and TraCI. First scenario: central Rome, Ita
 - Go: independently implemented watchdog.
 - Python: SUMO scenario generation, sensor emulation, metrics and differential tests.
 - Yggdrasil: inter-agent overlay; application authentication and authorization are separate requirements.
-- LLM: optional diagnostic and advisory module. Local vs OpenAI remains undecided; default disabled.
+- LLM: optional diagnostic and advisory module. Ollama with Qwen2.5 14B is the selected initial local advisory provider; OpenAI remains an optional future alternative. Advisory integration is disabled until its milestone is implemented and tested.
 
 ## Start here
 
 - [AGENTS.md](AGENTS.md): mandatory engineering rules.
 - [Architecture](docs/ARCHITECTURE.md): system design and safety contract.
 - [Roadmap](docs/ROADMAP.md): ordered implementation and acceptance gates.
+- [Local LLM decision and benchmark](docs/LLM_LOCAL.md): provider contract and measured performance.
 - [Rome experiment](docs/ROME_BASELINE.md): reported reference run and known limitations.
 
 ## Status

@@ -6,6 +6,6 @@
 3. Rust: local agent runtime with constrained decision interface; Go independent veto; differential testing against Lean. Test malformed inputs and failures. No real actuator drivers.
 4. Distributed simulation over Yggdrasil: authenticated peers, exclusive ownership, stale/replayed messages, partition/recovery tests. No remote takeover when ownership is uncertain. Test local fallback.
 5. Evaluate synthetic speeding and congestion scenarios, emergency coordination, fairness and downstream spillback. Compare delay, throughput, queue lengths, completed trips, teleports, collisions, unsafe transitions and computation cost. Report failures, not only averages.
-6. Optional LLM provider experiment after user decision: local versus OpenAI versus disabled. No LLM authority; no credentials in repository.
+6. Optional advisory experiment: local Ollama `qwen2.5:14b` (selected), versus disabled baseline. Implement the bounded asynchronous adapter and validate schema, timeouts, stale responses, overload and failure isolation; see [LLM_LOCAL.md](LLM_LOCAL.md). OpenAI comparison only with separate approval. No LLM authority; no credentials in repository. Do not proceed before milestones 0–5 pass review.
 
 Each milestone requires reproducible evidence and human review before progression. First Copilot task: milestone 1 on a minimal synthetic model, not citywide control. No automatic deployment.
