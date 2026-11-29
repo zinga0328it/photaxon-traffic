@@ -1,0 +1,31 @@
+# PHOTAXON TRAFFIC
+
+Research project for distributed, mathematically governed urban traffic simulation.
+
+**Lean 4 commands; LLMs advise.** The project studies executable decision functions with formally verified properties, independent watchdogs and modular agents communicating over Yggdrasil.
+
+## Scope
+
+Simulation only, using Eclipse SUMO and TraCI. First scenario: central Rome, Italy, based on OpenStreetMap data. No interfaces to real traffic lights, roadside controllers or enforcement systems. No license plates or personal identifiers. No claim of certification or guaranteed congestion elimination.
+
+## Architecture
+
+- Lean 4: authoritative deterministic decision model and proof obligations.
+- Rust: distributed agent runtime and constrained simulator adapter.
+- Go: independently implemented watchdog.
+- Python: SUMO scenario generation, sensor emulation, metrics and differential tests.
+- Yggdrasil: inter-agent overlay; application authentication and authorization are separate requirements.
+- LLM: optional diagnostic and advisory module. Local vs OpenAI remains undecided; default disabled.
+
+## Start here
+
+- [AGENTS.md](AGENTS.md): mandatory engineering rules.
+- [Architecture](docs/ARCHITECTURE.md): system design and safety contract.
+- [Roadmap](docs/ROADMAP.md): ordered implementation and acceptance gates.
+- [Rome experiment](docs/ROME_BASELINE.md): reported reference run and known limitations.
+
+## Status
+
+Design phase. No controller implementation, formal traffic proof, distributed runtime or deployment has been validated yet. Do not use on public roads.
+
+Map data © OpenStreetMap contributors (ODbL). Keep source attribution and data licensing separate from the software license. Software license to be confirmed by the maintainer.
