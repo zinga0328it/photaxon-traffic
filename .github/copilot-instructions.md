@@ -9,3 +9,5 @@ Consult [city infrastructure inventory](../docs/CITY_INFRASTRUCTURE.md) for reso
 Read [network isolation requirements](../docs/NETWORK_ISOLATION.md) before designing any module interface. Deny direct public access and LLM Internet access; segregate external ingestion and updates. No external news or message may authorize a simulated traffic action. Add defensive isolation tests to each relevant milestone.
 
 Read [private identity broker requirements](../docs/KEY_BROKER.md). Design peer identity and key lifecycle separately from decision authority. Keep endpoint private keys local, no public broker endpoint, and no new mandatory online dependency for Lean. Test local fault containment in SUMO only.
+
+Follow [emergency communications](../docs/EMERGENCY_COMMS.md): Telegram-first, mock-first, synthetic GPS, test-only OTP and authorization, interchangeable transport. Do not enable real recipients or live location collection. No transport may command signal phases or block local control.

@@ -14,7 +14,7 @@ Study simulated police, ambulance and fire-service priority, including concurren
 
 A separate notification module handles synthetic suspected violations and anomalies (e.g., modeled speeding, unsafe crossing, simulator faults). Deterministic event classification and validation precede optional LLM summarization. Clearly mark every message as SIMULATION / TEST; distinguish observations from suspected violations; do not infer guilt. Include only synthetic event ID, simulation time, simulated zone, event category, confidence/uncertainty and status. No plates, identities, personal information or real-time tracking of actual vehicles.
 
-Use mock transport and local audit records by default. Telegram adapter is optional, restricted to an explicitly approved test channel with credentials stored outside Git. No automated messages to real police or emergency services; no actual enforcement integrations. Review, deduplication, throttling and retry limits belong to the notification module. Delivery failure is isolated from traffic control. No token or recipient identifiers in public commits.
+Use mock transport and local audit records by default. Telegram is the selected first external test transport, restricted to an explicitly approved test channel with credentials stored outside Git. No automated messages to real police or emergency services; no actual enforcement integrations. Review, deduplication, throttling and retry limits belong to the notification module. Delivery failure is isolated from traffic control. No token or recipient identifiers in public commits.
 
 ## Acceptance gates
 
@@ -28,3 +28,7 @@ No real-world deployment or claim of physical safety. Any future public-road pro
 ## Local fault containment
 
 For simulated controller or communication faults, limit isolation to the smallest independently safe controller domain, preferably one intersection if modeled conditions permit. Keep neighboring intersections operating under validated local policies; assess pedestrian safety, clearance and downstream effects. A single signal is not a guaranteed means of isolating a street. This is fault containment, not deliberate street closure, pursuit interception or vehicle trapping. Escalate to simulated human review if safe local operation cannot be established.
+
+## Simulated operator requests
+
+The communication gateway may receive synthetic position and priority requests from enrolled test operators. It cannot relay arbitrary messages or commands to internal services. Independent authorization, freshness and position validation are required; OTP is not proof of vehicle identity or location accuracy. Refer to EMERGENCY_COMMS.md. No unconditional green, physical tracking, pursuit control or deliberate obstruction.

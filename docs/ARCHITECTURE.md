@@ -35,3 +35,7 @@ See [NETWORK_ISOLATION.md](NETWORK_ISOLATION.md). Separate the deterministic con
 ## Identity broker and smallest safe fault domain
 
 A separate private broker manages node identity and authorization lifecycle over the private network. Endpoint private keys stay local; authenticated peers establish protected sessions using reviewed standard protocols. Lean and Go remain independent of broker availability during local operation. Prefer one simulated intersection as the fault-containment domain where its safety assumptions hold; do not assume that one signal can close a street. See KEY_BROKER.md.
+
+## Interchangeable emergency communication gateway
+
+Telegram is the selected first test transport for synthetic emergency-vehicle requests and notifications. The isolated gateway authenticates enrolled test operators, validates OTP and synthetic position data, and forwards only narrowly scoped simulation events through an authorized interface. Qwen may suggest travel objectives; Lean decides admissibility and Go may veto. No public access to either model or control service. SMS/GSM, radio and other transports are future candidates under the same contract. See EMERGENCY_COMMS.md.

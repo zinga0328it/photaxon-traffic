@@ -8,7 +8,7 @@
 2. Private advisory: Ollama/Qwen in a separate restricted process or isolation domain, no direct Internet egress, no direct access to TraCI or control credentials. Raw Ollama endpoint local only. Authorized internal clients use a constrained, authenticated application interface.
 3. External data: independent collector, restricted outbound destinations and no unsolicited inbound sessions or control credentials. External feeds are optional and disabled by default. The collector validates format, size, freshness and provenance before passing minimized data to a restricted review/analysis interface. No arbitrary browsing or execution by the model.
 4. Maintenance: independent, explicitly authorized software/model update procedure. Verify provenance and integrity against trusted sources, stage in isolation, test before promotion, record version and rollback. Downloading news is not a software/model update.
-5. Notifications: independent mock-first outbound test adapter, optional approved test destination only, no control authority and no incoming command channel.
+5. Emergency communications: independent mock-first Telegram test gateway, optional explicitly approved test destination and enrolled test operators only. If enabled, retrieve test messages through outbound connections; accept only restricted, validated synthetic events, never incoming commands or arbitrary text for controllers. No control authority, public listener or direct bridge into the control network. See EMERGENCY_COMMS.md.
 
 ## Private network
 
@@ -35,3 +35,5 @@ This document specifies a defensive trust model, not a deployed configuration. A
 ## Private broker and availability
 
 The private identity broker coordinates authorized peer enrollment, public identity information, credential rotation and revocation; see KEY_BROKER.md. It is neither a traffic decision authority nor a required relay for every control message. Keep it outside public ingress and separate from Internet collectors and advisory inference. DDoS can still saturate underlying links or exhaust internal resources; evaluate isolation, bounded queues and local continuity rather than claiming immunity. On a network or node fault, restrict the affected control domain while other validated local controllers continue independently.
+
+The selected Telegram test transport does not alter private-network trust boundaries. The gateway is an untrusted boundary component; a compromised bot or account must not confer control privileges. OTP and claimed GPS alone are insufficient for emergency authorization. No external Internet messages can directly command a simulated phase.
