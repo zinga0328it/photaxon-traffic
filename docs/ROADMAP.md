@@ -9,3 +9,5 @@
 6. Optional advisory experiment: local Ollama `qwen2.5:14b` (selected), versus disabled baseline. Implement the bounded asynchronous adapter and validate schema, timeouts, stale responses, overload and failure isolation; see [LLM_LOCAL.md](LLM_LOCAL.md). OpenAI comparison only with separate approval. No LLM authority; no credentials in repository. Do not proceed before milestones 0–5 pass review.
 
 Each milestone requires reproducible evidence and human review before progression. First Copilot task: milestone 1 on a minimal synthetic model, not citywide control. No automatic deployment.
+
+7. Emergency coordination and notifications: following review of the core safety milestones, implement simulated emergency-vehicle priority and mock alert delivery, then evaluate optional Telegram test-channel integration with maintainer approval. See [EMERGENCY_ALERTS.md](EMERGENCY_ALERTS.md). Test simultaneous conflicting requests, loss of communication, false positives, clearance, downstream congestion, expiry, recovery and notification failures. No real-world police messaging or infrastructure integration.

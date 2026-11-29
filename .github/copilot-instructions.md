@@ -1,3 +1,5 @@
 # Copilot instructions
 
 Follow [AGENTS.md](../AGENTS.md), [architecture](../docs/ARCHITECTURE.md) and [roadmap](../docs/ROADMAP.md). Implement only the current approved milestone. Lean is the decision authority, LLM advisory only. Simulation only. Do not bypass proofs or the independent safety gate, including during emergencies. Preserve existing datasets and baseline results. Write tests and document limitations; do not claim tests were run unless they were. Use local Ollama with `qwen2.5:14b` for the approved future advisory milestone; follow [local LLM contract](../docs/LLM_LOCAL.md). Keep integration disabled until tested. OpenAI is a future opt-in alternative, never a silent fallback. Do not implement LLM integration ahead of the core safety milestones.
+
+Read [emergency and alert requirements](../docs/EMERGENCY_ALERTS.md). Keep emergency priority under Lean at every control step. Implement only in the simulator, after core safety milestones; Telegram mock first, no live police integration or intentional obstruction.

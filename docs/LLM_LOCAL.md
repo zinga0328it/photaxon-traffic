@@ -32,3 +32,7 @@ Prompt asked for a concise JSON strategy for a simulated network with 150 vehicl
 After core safety milestones: compare fixed-time and mathematical adaptive baselines with/without advisory mode using identical scenarios and seeds. Record warm/cold p50/p95 latency, throughput, queue drops, GPU/RAM use, valid advisory fraction, advisory usefulness, simulation metrics and repeatability. Inject outage, slow response, malformed JSON and stale requests; verify control path does not wait for inference and no unvalidated command reaches the simulator. Test only synthetic scenarios. Record actual commands/results; no claim of successful integration until tested.
 
 Implementation choices (initial concurrency one, bounded queue, exact timeout and schema to be specified and tested) are design proposals, not measured guarantees.
+
+## Emergency advisory and notification extension
+
+Qwen may draft clearly labeled synthetic incident reports and propose aggregate emergency priority objectives. No authority to alter phases, approve accusations or select real recipients. The independent notification adapter validates and deduplicates events and uses a mock transport by default. Telegram delivery to an approved test channel is a separate optional step. See [EMERGENCY_ALERTS.md](EMERGENCY_ALERTS.md). Inference and notification failures must never delay the Lean control loop.

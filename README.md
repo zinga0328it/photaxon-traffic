@@ -23,6 +23,7 @@ Simulation only, using Eclipse SUMO and TraCI. First scenario: central Rome, Ita
 - [Architecture](docs/ARCHITECTURE.md): system design and safety contract.
 - [Roadmap](docs/ROADMAP.md): ordered implementation and acceptance gates.
 - [Local LLM decision and benchmark](docs/LLM_LOCAL.md): provider contract and measured performance.
+- [Emergency coordination and alerts](docs/EMERGENCY_ALERTS.md): simulated priority and Telegram test-notification contract.
 - [Rome experiment](docs/ROME_BASELINE.md): reported reference run and known limitations.
 
 ## Status
