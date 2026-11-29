@@ -14,3 +14,6 @@ Initial advisory provider is local Ollama (`qwen2.5:14b`), as approved by the ma
 
 ## Emergency and alert modules
 Follow docs/EMERGENCY_ALERTS.md. Lean evaluates the deterministic traffic controller at every simulation control step, including emergencies; asynchronous LLM output can only propose advisory priorities and draft alerts. No intentional traffic jams, vehicle trapping, pursuit interception tactics, unconditional green guarantees or forced immediate yellow/red. Model authenticated simulated emergency requests, compatible movement priority, safe clearance, conflict resolution, expiry and recovery. Telegram is an optional notification adapter for synthetic events, mocked by default; a test channel requires explicit approval. No contact with real authorities, no automated enforcement or accusations, no real vehicle identifiers. Never block control on notification delivery.
+
+## Infrastructure inventory
+Consult docs/CITY_INFRASTRUCTURE.md when planning resources or module boundaries. It is a preliminary inventory, not an approved procurement list or deployment design. Implement only simulation milestones. Do not buy hardware, install additional services or connect physical controllers without separate authorization. Record measurements before making capacity claims.

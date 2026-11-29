@@ -23,3 +23,7 @@ The maintainer selected local Ollama with `qwen2.5:14b` as the initial advisory 
 ## Continuous emergency coordination and notifications
 
 Lean's deterministic executable control loop remains active during normal traffic, congestion and simulated emergencies. Rust agents exchange authenticated simulated priority requests over Yggdrasil; Go independently vetoes inadmissible changes. Qwen may analyze aggregate conditions, suggest safe priority objectives and draft notification text asynchronously, but cannot pilot phases or trigger a police intervention. A separate notification module handles synthetic suspected violations, with deduplication and review, initially via a mock Telegram adapter. See [EMERGENCY_ALERTS.md](EMERGENCY_ALERTS.md). No deliberate congestion or real pursuit control; emergency priority is conditional on safety and available capacity.
+
+## Infrastructure planning
+
+See [CITY_INFRASTRUCTURE.md](CITY_INFRASTRUCTURE.md) for the preliminary hardware, software, mathematical-model and operational inventory. The laboratory uses existing resources first; any city-scale physical infrastructure is a separate feasibility assessment, not a deployment plan or authorization.
